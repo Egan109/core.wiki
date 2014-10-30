@@ -6,7 +6,7 @@ ApiApplication class also specifies which package contains all the root-resource
 
 The ApiApplication class indicates that the application path is "v1" which means that the URIs for the feed are the application name, "v1", and then what is specified in the root-resource classes. Each command requires an application key and an agency. This means that URIs will be something like `/api/V1/key/TEST_KEY/agency/sfmta/command/predictionsByLoc` where "api" is the webapp application name.
 
-##Transitime commands.
+##Transitime XML/JSON commands.
 
 Note: you must set the Accept: header in the request. Otherwise the API will return Error 400 Bad Request. This is true even if you set the format query string parameter to json or xml. Browsers automatically set the Accept header but wget does not so you have to use `wget --header='Accept: application/xml'` URL.
 
