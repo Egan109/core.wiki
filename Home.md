@@ -1,7 +1,11 @@
-# Overview
-This is a first attempt at adding some general documentation for the Transitime real-time transit information system.
+# Transitime
+General documentation for the Transitime real-time transit information system.
 
-## Topics
+## Overview
+* [Overview](Overview)
+* [Advantages][Advantages]
+
+## Components
 * [GTFS Processing](GTFS Processing)
 * [API](API)
 * [Revisions](Revisions)
