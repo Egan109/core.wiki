@@ -3,6 +3,6 @@ Transitime is an open-source real-time transit information system. It combines r
 
 The goal of the system is to provide superior functionality, and not just be an open-source version of any other system. It is designed to provide the most accurate predictions possible, even in a complicated large city environment. It is also intended to work for very large systems (more than a thousand vehicles), including those in developing countries.
 
-A production worthy implementation can be created and supported by Transitime, or by others who have extensive extensive experience with large open-source projects.
+The system is contains a great deal of functionality. In addition, each transit agency operates differently. Because of this complexity a Transitime system is not easy to setup to run optimally. A production worthy implementation can be created and supported by Transitime, or by others who have extensive extensive experience with large open-source projects.
 
 
