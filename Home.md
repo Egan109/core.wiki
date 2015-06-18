@@ -3,7 +3,7 @@ General documentation for the Transitime real-time transit information system.
 
 ## Overview
 * [Overview](Overview)
-* [Advantages][Advantages]
+* [Advantages](Advantages)
 
 ## Components
 * [GTFS Processing](GTFS Processing)
