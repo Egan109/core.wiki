@@ -1,7 +1,7 @@
 # Transitime Overview
 Transitime is an open-source real-time transit information system. It combines readily available GPS data and GTFS data to provide real-time arrival information such as "next bus is in 5 minutes". It also provides management tools so that a transit agency can more effectively management their system.
 
-The goal of the system is to provide superior functionality, and not just be an open-source version of any other system. It is designed to provide the most accuracy predictions possible, even in a complicated large city environment. It is also intended to work for very large systems, including those in developing countries.
+The goal of the system is to provide superior functionality, and not just be an open-source version of any other system. It is designed to provide the most accurate predictions possible, even in a complicated large city environment. It is also intended to work for very large systems (more than a thousand vehicles), including those in developing countries.
 
 A production worthy implementation can be created and supported by Transitime, or by others who have extensive extensive experience with large open-source projects.
 
