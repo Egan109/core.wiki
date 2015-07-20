@@ -7,6 +7,7 @@ General documentation for the Transitime real-time transit information system.
 
 ## Components
 * [GTFS Processing](GTFS Processing)
+* [AVL/GPS Feed](AVL/GPS Feed)
 * [API](API)
 * [Revisions](Revisions)
 * [Database](Database)
