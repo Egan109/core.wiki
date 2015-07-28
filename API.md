@@ -1,6 +1,6 @@
 #API
 
-The API consists of there feeds: 1) a Transitime JSON/XML feed intended for user interface applications; 2) GTFS-realtime feed for large applications such as Google; and 3) SIRI feed simply because it is considered a standard.
+The API consists of three feeds: 1) a Transitime JSON/XML feed intended for user interface applications; 2) GTFS-realtime feed for large applications such as Google; and 3) SIRI feed simply because it is considered a standard.
 
 ApiApplication class also specifies which package contains all the root-resource classes that specify the individual commands. There is a separate root-resource class for each of the feeds.
 
