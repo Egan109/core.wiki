@@ -11,7 +11,7 @@ Currently the set up of transtime is very complex with little available document
  
 ##Schdule
 26th-onwards
-1.Create tables required for TransiTime.
+1.Create tables required for TransiTime. 
 2.Import GTFS sample into TransiTime.
 
 10th to 26th-Study+exams
