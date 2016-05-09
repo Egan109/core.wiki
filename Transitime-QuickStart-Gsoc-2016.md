@@ -12,14 +12,15 @@ Currently the set up of transtime is very complex with little available document
 ##Schdule
 26th-onwards
 1.Create tables required for TransiTime.
-***
 
 2.Import GTFS sample into TransiTime.
 
-10th to 26th-Study+exams
+10th to 26th
+-Study+exams
+
 8th May-to-10th May
 1. Start OBA QuickStart-done
-2.install Postgres Sql-done
+2.Install Postgres Sql-done
 
 10th may-26th may -exams
 ##Report
