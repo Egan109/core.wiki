@@ -16,6 +16,8 @@ Currently the set up of transtime is very complex with little available document
 
 2.Import GTFS sample into TransiTime.
 
+3.Set up Transitime Successfuly.
+
 10th to 26th    -Study+exams
 
 8th May-to-10th May
