@@ -16,18 +16,18 @@ Currently the set up of transtime is very complex with little available document
 
 2.Import GTFS sample into TransiTime.
 
-10th to 26th
--Study+exams
+10th to 26th    -Study+exams
 
 8th May-to-10th May
 
-1. Start OBA QuickStart-done
+1.Start OBA QuickStart-done
 
 2.Install Postgres Sql-done
 
 ##Report
 
 2nd May-to-7th May
+
 1. 1-Introduce Myself and project on TransiTime mailing list and OBA mailing lists.-done
 
 2. Set up and link Github Wiki from Osgeo website-done
@@ -40,7 +40,9 @@ Ref-https://www.youtube.com/watch?v=HVsySz-h9r4
 5. Clone OneBusAway and build with maven then pull into eclipse using eclipse maven plugin-done
 
 24th april-to-1 may
+
 1. Installing and understanding maven.-done
+
 2. Installing Eclipse -done
 
 ##Student's Biography
