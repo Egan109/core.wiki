@@ -10,7 +10,8 @@ To create a QuickStart version to the Transtime application
 Currently the set up of transtime is very complex with little available documentation this creates the first barrier to entry preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
  
 ##Schdule
-26th-onwards
+26th-onwards-
+
 1.Create tables required for TransiTime.
 
 2.Import GTFS sample into TransiTime.
@@ -21,8 +22,6 @@ Currently the set up of transtime is very complex with little available document
 8th May-to-10th May
 1. Start OBA QuickStart-done
 2.Install Postgres Sql-done
-
-10th may-26th may -exams
 ##Report
 
 2nd May-to-7th May
