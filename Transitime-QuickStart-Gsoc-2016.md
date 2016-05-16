@@ -18,15 +18,19 @@ Currently the set up of transtime is very complex with little available document
 
 3.Set up Transitime Successfuly.
 
-10th to 26th    -Study+exams
+10th to 26th    
+-Study+exams
+
+-Git commits
+
+##Report
 
 8th May-to-10th May
 
-1.Start OBA QuickStart-done
+ 1.Start OBA QuickStart-done
 
-2.Install Postgres Sql-done
+ 2.Install Postgres Sql-done
 
-##Report
 
 2nd May-to-7th May
 
