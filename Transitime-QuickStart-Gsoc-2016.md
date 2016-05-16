@@ -27,10 +27,9 @@ Currently the set up of transtime is very complex with little available document
 
 8th May-to-10th May
 
- 1.Start OBA QuickStart-done
+1. Start OBA QuickStart-done
 
- 2.Install Postgres Sql-done
-
+2.Install Postgres Sql-done
 
 2nd May-to-7th May
 
