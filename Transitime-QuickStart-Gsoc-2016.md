@@ -29,7 +29,7 @@ Currently the set up of transtime is very complex with little available document
 
 1. Start OBA QuickStart-done
 
-2.Install Postgres Sql-done
+2. Install Postgres Sql-done
 
 2nd May-to-7th May
 
