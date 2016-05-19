@@ -21,7 +21,7 @@ Currently the set up of transtime is very complex with little available document
 10th to 26th    
 -Study+exams
 
--Git commits
+-Git commits-done
 
 ##Report
 
