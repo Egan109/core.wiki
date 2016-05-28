@@ -21,7 +21,7 @@ Currently the set up of transtime is very complex with little available document
 ##Report 
 
 10th to 28th    
--Created Sample installation gui along with Input and output goals and User story for project. 
+-Created Sample installation gui along with Input and output goals and User story for project.                              
 -Researched further into GTFS and GTFS realtime feeds gaining a greater understanding of the project with help from my                          mentor Sean Og.
 
 -Study+exams
