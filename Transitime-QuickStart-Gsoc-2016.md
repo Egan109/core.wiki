@@ -10,7 +10,7 @@ To create a QuickStart version to the Transtime application
 Currently the set up of transtime is very complex with little available documentation this creates the first barrier to entry preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
  
 ##Schdule
-26th-onwards-
+30th-3rd june
 
 1.Create tables required for TransiTime.
 
