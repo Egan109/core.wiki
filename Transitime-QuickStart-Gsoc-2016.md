@@ -3,7 +3,7 @@
 
 ##Project 
 
-To create a QuickStart version of the transTime application
+To create a QuickStart version of the transiTime application
 
 ###Details
 
