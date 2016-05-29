@@ -20,7 +20,7 @@ Completing this will give a greater understanding of the project and will be cru
 
 #27th to 28th May
 
-![GUI, OBA, Transitime, Installation, QuickStart, OSgeo, Gsoc, report](http://i.imgur.com/QXozuZn.png)
+![GUI, OBA, Transitime, Installation, QuickStart, OSgeo, Gsoc, report](http://i.imgur.com/vruNIiB.png)
 -Created draft design for gui detailing input fields and expected output.  
                             This is a general concept of the Installation gui for the transiTime QuickStart. I designed it                             to mimic the OBA Quickstart to a degree as users using this will most likely be familiar with the OBA version.This i hope will add to the ease of use. 
 
