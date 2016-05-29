@@ -51,7 +51,7 @@ Ref-https://www.youtube.com/watch?v=HVsySz-h9r4
 
 5. Clone OneBusAway and build with maven then pull into eclipse using eclipse maven plugin-done
 
-#24th April-to-1 May
+#24th April to 1 May
 
 1. Installing and understanding maven.-done
 
