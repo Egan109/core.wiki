@@ -11,20 +11,21 @@ Currently the set up of transtime is very complex with little available document
  
 ##Schdule
 30th-3rd june
+I plan to install a running instance of transiTime on my local windows computer and document the steps involved in installation. This I expect to be a difficult task as the main aim of the project is to automate this motivated by the lack of documentation and the complexity of setup for new users. Due to its level of difficulty to complete successfully it is the main  barrier to using TransiTime.
 
-1.Create tables required for TransiTime.
-
-2.Import GTFS sample into TransiTime.
-
-3.Set up Transitime Successfuly.
+Completing this will give a greater understanding of the project and will be crucial for allowing me to design and plan  the components and functions of the project
 
 ##Report 
 
-10th to 28th    
+27th to 28th   
+
+![](http://i.imgur.com/QXozuZn.png) 
 -Created Sample installation gui along with Input and output goals and User story for project.                              
 -Researched further into GTFS and GTFS realtime feeds gaining a greater understanding of the project with help from my                          mentor Sean Og.
 
--Study+exams
+10th to 26th
+
+-Study+exams-finished on the 26th
 
 -Git commits-done
 
