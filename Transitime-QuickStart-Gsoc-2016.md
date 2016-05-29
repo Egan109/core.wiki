@@ -10,7 +10,8 @@ To create a QuickStart version to the Transtime application
 Currently the set up of transtime is very complex with little available documentation this creates the first barrier to entry preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
  
 ##Schdule
-30th-3rd june
+30th-3rd June
+
 I plan to install a running instance of transiTime on my local windows computer and document the steps involved in installation. This I expect to be a difficult task as the main aim of the project is to automate this motivated by the lack of documentation and the complexity of setup for new users. Due to its level of difficulty to complete successfully it is the main  barrier to using TransiTime.
 
 Completing this will give a greater understanding of the project and will be crucial for allowing me to design and plan  the components and functions of the project
@@ -19,8 +20,10 @@ Completing this will give a greater understanding of the project and will be cru
 
 27th to 28th   
 
-![](http://i.imgur.com/QXozuZn.png) 
--Created Sample installation gui along with Input and output goals and User story for project.                              
+![GUI, OBA, Transitime, Installation, QuickStart, OSgeo, Gsoc, report](http://i.imgur.com/QXozuZn.png)
+-Created Sample installation gui along with Input and output goals and User story for project.  
+                            This is a general concept of the Installation gui for the Transitime QuickStart. I designed it                             to mimic the OBA Quickstart to a degree as users using this will most likely be familiar with the OBA version.This i hope will add to the ease of use. 
+
 -Researched further into GTFS and GTFS realtime feeds gaining a greater understanding of the project with help from my                          mentor Sean Og.
 
 10th to 26th
