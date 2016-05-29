@@ -32,13 +32,13 @@ Completing this will give a greater understanding of the project and will be cru
 
 -Git commits-done
 
-#8th May-to-10th May
+#8th to 10th May
 
 1. Start OBA QuickStart-done
 
 2. Install Postgres Sql-done
 
-2nd May-to-7th May
+#2nd to 7th May
 
 1. 1-Introduce Myself and project on TransiTime mailing list and OBA mailing lists.-done
 
@@ -51,7 +51,7 @@ Ref-https://www.youtube.com/watch?v=HVsySz-h9r4
 
 5. Clone OneBusAway and build with maven then pull into eclipse using eclipse maven plugin-done
 
-#24th april-to-1 may
+#24th April-to-1 May
 
 1. Installing and understanding maven.-done
 
