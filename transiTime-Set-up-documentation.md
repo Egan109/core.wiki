@@ -21,3 +21,5 @@ example :SchemaGenerator.jar -o C:\Users\Brendan\Documents\Transitime\transiTime
 this will send the files to where you previously instructed eg C:\Users\Brendan\Documents\Transitime\transiTimeSchema. find these files and run them in your sql. this will create the Schema structure for transiTime
 
 note:there is a separate sql file for each type of database software you may be using. you only need to run the one that applies to you. (i.e if your using postgresql run the postgresql the others will not be compatible) 
+
+## Running GTFSFileprocessor.jar (importing GTFS static data)
