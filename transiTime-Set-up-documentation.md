@@ -1,10 +1,10 @@
 
  I'll be documenting my try at setting up transiTime to be used as help for anyone else trying to set up transiTime 
 ## Steps to set up transiTime
-##1) Set up database
--if this causes trouble look to database documentation for help with this. Transtime works with Mysql, Postgresql, and oracle
+##1) Create database
+-if this causes trouble, look to database documentation for help with this. Transtime works with Mysql, Postgresql, and oracle
 
--i'll be using Postgresql. 
+-I'll be using Postgresql. 
 ##2) Setting up Schema structure
 For this navigate using command prompt(could also be done in eclipse) to "where you have transiTime stored"\core\transitime\target
 
@@ -19,22 +19,25 @@ enter SchemaGenerator.jar -o "where you want the outputted sql files to go" -p o
 example :
 java -jar SchemaGenerator.jar -o C:\Users\Brendan\Documents\Transitime\transiTimeSchema -p org.transitime.db.structs
 
-this will send the files to where you previously instructed eg C:\Users\Brendan\Documents\Transitime\transiTimeSchema. find these files and run them in your sql. this will create the Schema structure for transiTime
+this will send the files to where you previously instructed eg C:\Users\Brendan\Documents\Transitime\transiTimeSchema. find these files and run them in your SQL. this will create the Schema structure for transiTime
 
-note:there is a separate sql file for each type of database software you may be using. you only need to run the one that applies to you. (i.e if you're using postgresql run the postgresql the others will not be compatible) 
+When you're done it should look something like this:
+![](http://i.imgur.com/PpieUBj.png)
+
+note:there is a separate SQL file for each type of database software you may be using. you only need to run the one that applies to you. (i.e if you're using PostgreSQL run the PostgreSQL the others will not be compatible) 
 
 //other way for web to enter
 
 ## Running GTFSFileprocessor.jar (importing GTFS static data)
 This will bring the gtfs data from the gtfs file into the transiTime database so it can used by transitime.
 
-### Step 1)-Creating the transiTimeConfig.xml file
-For this you will need to create a transiTimeConfig.xml file(there may be another way to do this without creating the xml file but I'm not sure how to do it).
+### Step 1)-Creating the transiTimeConfig.XML file
+For this, you will need to create a transiTimeConfig.XML file(there may be another way to do this without creating the XML file but I'm not sure how to do it).
 
 look here for an example config file
 https://github.com/scrudden/transitime-docker/blob/master/config/transiTimeConfig.xml
 
-Create this file somewhere you can reference it. I created it in the Transitime/core by duplicating the pom file and renaming it to transiTimeConfig.xml and then replacing everything in that file with the contents of the transitimeConfig.xml file I linked to above.
+Create this file somewhere you can reference it. I created it in the transiTime/core by duplicating the pom file and renaming it to transiTimeConfig.xml and then replacing everything in that file with the contents of the transitimeConfig.XML file I linked to above.
 
 ### Step 2)-Altering the transiTimeConfig.xml file
 
@@ -43,24 +46,24 @@ You will need to make a few changes to this file for it to work with your setup
 The first change will be to alter the database values.
 
 transiTimeConfig.xml-orginal file (found on line 36)
-
+>
 >\<db>     
 >       \<dbName>AGENCYNAME</dbName>\</dbName>
->
+
 >      <dbHost>POSTGRES_PORT_5432_TCP_ADDR:POSTGRES_PORT_5432_TCP_PORT</dbHost>
->
+
 >       <dbType>postgresql</dbType>
->
+
 >       <dbUserName>postgres</dbUserName>
->
+
 >       <dbPassword>PGPASSWORD</dbPassword>
->
+
 >\<db>   
 >
 
 ![](http://i.imgur.com/3NCZxTh.png)
 
-This is a picture of my database set up I've highlighted which value are used for each variable in config file.
+This is a picture of my database set up I've highlighted which value are used for each variable in the config file.
 
 transiTimeConfig.xml-My altered file
 >
