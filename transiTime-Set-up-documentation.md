@@ -42,7 +42,7 @@ You will need to make a few changes to this file for it to work with your setup
 
 The first change will be to alter the database values.
 
-Orginal file (found on line 36)
+transiTimeConfig.xml-orginal file (found on line 36)
 
 >\<db>     
 >       \<dbName>AGENCYNAME</dbName>\</dbName>
@@ -58,9 +58,11 @@ Orginal file (found on line 36)
 >\<db>   
 >
 
-![](http://i.imgur.com/7YjU9BJm.png)
+![](http://i.imgur.com/3NCZxTh.png)
 
-My altered file
+This is a picture of my database set up I've highlighted which value are used for each variable in config file.
+
+transiTimeConfig.xml-My altered file
 >
 >\<db> 
        
@@ -76,4 +78,6 @@ My altered file
 
 >\</db>  
 >
+
+You will also need to change the 
 -c C:\Users\Brendan\Documents\Transitime\core\transiTimeconfig.xml -gtfsDirectoryName C:\Users\Brendan\Documents\GTFS\GTFSAUS\ -storeNewRevs  -maxTravelTimeSegmentLength 1000
