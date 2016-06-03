@@ -1,12 +1,12 @@
 
- I'll be documenting my try at setting up transiTime to be used as help for anyone else trying to set up transiTime 
+ I'll be documenting my attempt at setting up transiTime to be used as help for anyone else trying to set up transiTime 
 ## Steps to set up transiTime
 ##1) Create database
 -if this causes trouble, look to database documentation for help with this. Transtime works with Mysql, Postgresql, and oracle
 
 -I'll be using Postgresql. 
-##2) Setting up Schema structure
-For this navigate using command prompt(could also be done in eclipse) to "where you have transiTime stored"\core\transitime\target
+##2) Setting up schema structure
+For this navigate using command prompt(could also be done useing eclipse) to "where you have transiTime stored"\core\transitime\target
 
 
 where you should see a list of applications including SchemaGenerator.jar
@@ -22,7 +22,7 @@ example :
 
 java -jar SchemaGenerator.jar -o C:\Users\Brendan\Documents\Transitime\transiTimeWebSchema -p org.transitime.db.structs
 
-this will send the files to where you previously instructed eg C:\Users\Brendan\Documents\Transitime\transiTimeSchema. find these files and run them in your SQL. this will create the Schema structure for transiTime
+this will send the files to where you previously instructed eg C:\Users\Brendan\Documents\Transitime\transiTimeSchema. find these files and run them in your SQL. this will create the schema structure for transiTime
 
 When you're done it should look something like this:
 ![](http://i.imgur.com/PpieUBj.png)
@@ -37,7 +37,7 @@ Example:
 java -jar SchemaGenerator.jar -o C:\Users\Brendan\Documents\Transitime\transiTimeSchema -p org.transitime.db.webstructs
 
 ## Running GTFSFileprocessor.jar (importing GTFS static data)
-This will bring the gtfs data from the gtfs file into the transiTime database so it can used by transitime.
+This will bring the GTFS data from the GTFS file into the transiTime database so it can be used by transiTime.
 
 ### Step 1)-Creating the transiTimeConfig.XML file
 For this, you will need to create a transiTimeConfig.XML file(there may be another way to do this without creating the XML file but I'm not sure how to do it).
@@ -46,7 +46,7 @@ look here for an example of the config file you will need to create:
 
 https://github.com/scrudden/transitime-docker/blob/master/config/transiTimeConfig.xml
 
-Create this file somewhere you can reference it. I created it in the transiTime/core by duplicating the pom file and renaming it to transiTimeConfig.xml and then replacing everything in that file with the contents of the transitimeConfig.XML file I linked to above.
+Create this file somewhere you can reference it. I created it in the transiTime/core by duplicating the pom file and renaming it to transiTimeConfig.xml and then replacing everything in that file with the contents of the transitimeConfig.XML file that I linked to above.
 
 ### Step 2)-Altering the transiTimeConfig.xml file
 
@@ -116,9 +116,10 @@ My altered Hibernate file:
    
 >\</hibernate>
 
+note:you do not need to make the hibernate file, it is included in the transiTime application, you just need to point to it correctly
 ### Step 3)-Running GtfsFileProcessor.jar
 
-with all that done you can run the line from where you ran SchemaGenorator.jar ie ("where you have transiTime stored"\core\transitime\target
+With that all done, you can run the line from where you ran SchemaGenorator.jar (eg "where you have transiTime stored"\core\transitime\target)
 
 java -jar GtfsFileProcessor.jar -c <transitimeConfig.xmlfilelocation> -gtfsDirectoryName <GTFSfilelocation> -storeNewRevs  -maxTravelTimeSegmentLength 1000
 
