@@ -1,24 +1,41 @@
-###  Google Summer of Code 2016
+#  Google Summer of Code 2016
 
 
 ##Project 
 
 To create a QuickStart version of the transiTime application
 
-###Details
+##Details
 
-Currently the set up of transtime is very complex with little available documentation this creates the first barrier to entry preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
+Currently the set up of transtime is very complex with little available documentation this creates the first barrier to entry, preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
  
-##Schdule
-#30th-3rd June
+##  **Schdule**
 
-I plan to install a running instance of transiTime on my local windows computer and document the steps involved in installation. This I expect to be a difficult task as the main aim of the project is to automate this motivated by the lack of documentation and the complexity of setup for new users. Due to its level of difficulty to complete successfully it is the main  barrier to using TransiTime.
+Begin constructing the stub of the transiTime quickstart.
+The aim is to automate the setup steps I performed manually this week. That is to import a GTFS file into transiTime.
 
-Completing this will give a greater understanding of the project and will be crucial for allowing me to design and plan  the components and functions of the project
+I also intend fixing the bug I found and submitting this fix as a pull request to gain experience with GIT
 
-##Report 
+## **Report**
 
-#27th to 28th May
+### 30th-3rd June
+
+I made progress in setting up transiTime.
+I created and set up the database needed for transiTime. 
+I set up the schema structure for the transiTime core, created the transiTimeConfig.xml file and configured it for my own setup.
+I imported GTFS data from a GTFS file into the transiTime database.
+During this process, I identified a bug in the GTFS file processor and raised it as an issue on the transiTime Github.
+https://github.com/Transitime/core/issues/32#issuecomment-223153813
+
+I heavily documented everything to help anyone else trying to set up transiTime, this can be found here:
+
+https://github.com/Egan109/core/wiki/transiTime-Set-up-documentation
+
+I had a call with my mentor. This is arranged to happen weekly.
+
+
+
+###  27th to 28th May
 
 ![GUI, OBA, Transitime, Installation, QuickStart, OSgeo, Gsoc, report](http://i.imgur.com/vruNIiB.png)
 -Created draft design for gui detailing input fields and expected output.  
@@ -26,19 +43,19 @@ Completing this will give a greater understanding of the project and will be cru
 
 -Researched further into GTFS and GTFS realtime feeds gaining a greater understanding of the project with help from my                          mentor.
 
-#10th to 26th May
+### 10th to 26th May
 
 -Study+exams-finished on the 26th
 
 -Git commits-done
 
-#8th to 10th May
+### 8th to 10th May
 
 1. Start OBA QuickStart-done
 
 2. Install Postgres Sql-done
 
-#2nd to 7th May
+### 2nd to 7th May
 
 1. 1-Introduce Myself and project on TransiTime mailing list and OBA mailing lists.-done
 
@@ -51,7 +68,7 @@ Ref-https://www.youtube.com/watch?v=HVsySz-h9r4
 
 5. Clone OneBusAway and build with maven then pull into eclipse using eclipse maven plugin-done
 
-#24th April to 1 May
+### 24th April to 1 May
 
 1. Installing and understanding maven.-done
 
