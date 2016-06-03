@@ -6,7 +6,7 @@
 
 -I'll be using Postgresql. 
 ##2) Setting up schema structure
-For this navigate using command prompt(could also be done useing eclipse) to "where you have transiTime stored"\core\transitime\target
+For this navigate using command prompt(could also be done using eclipse) to "where you have transiTime stored"\core\transitime\target
 
 
 where you should see a list of applications including SchemaGenerator.jar
@@ -94,7 +94,7 @@ transiTimeConfig.xml-My altered file
 
 You will also need to change the Hibernate config file to your own setup
 eg
-Orginal <Hibernate> from transiTimeConfig.xml file(found line 43)
+Orginal <Hibernate> from transiTimeConfig.XML file(found line 43)
 
 >\<hibernate>
 
