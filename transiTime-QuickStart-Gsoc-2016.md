@@ -10,6 +10,7 @@ To create a QuickStart version of the transiTime application
 Currently the set up of transtime is very complex with little available documentation this creates the first barrier to entry, preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
  
 ##  **Schdule**
+### 7th to 10th
 
 Begin constructing the stub of the transiTime quickstart.
 The aim is to automate the setup steps I performed manually this week. That is to import a GTFS file into transiTime.
