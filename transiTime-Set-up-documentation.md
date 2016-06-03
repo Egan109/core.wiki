@@ -84,17 +84,26 @@ transiTimeConfig.xml-My altered file
 
 You will also need to change the Hibernate config file to your own setup
 eg
-Orginal <Hibernate> from transiTimeConfig.xml file
+Orginal <Hibernate> from transiTimeConfig.xml file(found line 43)
 
-> \<hibernate>
->      \ \<configFile>/usr/local/transitime/config/hibernate.cfg.xml\</configFile>        
-> \</hibernate>
-
-My altered Hibernate file
 >\<hibernate>
->      \ <configFile>
->C:\Users\Brendan\Documents\Transitime\core\transitime\src\main\resources\postgres_hibernate.cfg
->    \   </configFile>        
->   \ </hibernate>
+
+>       \<configFile>
+
+>           /usr/local/transitime/config/hibernate.cfg.xml
+
+>      \</configFile>        
+>\</hibernate>
+
+My altered Hibernate file:
+>\<hibernate>
+
+>      <configFile>
+
+>           C:\Users\Brendan\Documents\Transitime\core\transitime\src\main\resources\postgres_hibernate.cfg
+
+>      </configFile>     
+   
+>\</hibernate>
 
 -c C:\Users\Brendan\Documents\Transitime\core\transiTimeconfig.xml -gtfsDirectoryName C:\Users\Brendan\Documents\GTFS\GTFSAUS\ -storeNewRevs  -maxTravelTimeSegmentLength 1000
