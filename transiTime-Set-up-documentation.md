@@ -116,6 +116,8 @@ My altered Hibernate file:
    
 >\</hibernate>
 
+### Step 3)-Running GtfsFileProcessor.jar
+
 with all that done you can run the line from where you ran SchemaGenorator.jar ie ("where you have transiTime stored"\core\transitime\target
 
 java -jar GtfsFileProcessor.jar -c <transitimeConfig.xmlfilelocation> -gtfsDirectoryName <GTFSfilelocation> -storeNewRevs  -maxTravelTimeSegmentLength 1000
