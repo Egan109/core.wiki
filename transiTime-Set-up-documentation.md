@@ -13,11 +13,14 @@ where you should see a list of applications including SchemaGenerator.jar
 
 to set up the SQL queries that will create the schema structure (ie.the tables required for transiTime) 
 
-enter SchemaGenerator.jar -o "where you want the outputted sql files to go" -p org.transitime.db.structs    
+enter:
+
+ java -jar SchemaGenerator.jar -o "where you want the outputted sql files to go" -p org.transitime.db.structs    
 
 
 example :
-java -jar SchemaGenerator.jar -o C:\Users\Brendan\Documents\Transitime\transiTimeSchema -p org.transitime.db.structs
+
+java -jar SchemaGenerator.jar -o C:\Users\Brendan\Documents\Transitime\transiTimeWebSchema -p org.transitime.db.structs
 
 this will send the files to where you previously instructed eg C:\Users\Brendan\Documents\Transitime\transiTimeSchema. find these files and run them in your SQL. this will create the Schema structure for transiTime
 
@@ -26,7 +29,12 @@ When you're done it should look something like this:
 
 note:there is a separate SQL file for each type of database software you may be using. you only need to run the one that applies to you. (i.e if you're using PostgreSQL run the PostgreSQL the others will not be compatible) 
 
-//other way for web to enter
+
+you can also run this to make the schema for the webapp
+
+Example:
+
+java -jar SchemaGenerator.jar -o C:\Users\Brendan\Documents\Transitime\transiTimeSchema -p org.transitime.db.webstructs
 
 ## Running GTFSFileprocessor.jar (importing GTFS static data)
 This will bring the gtfs data from the gtfs file into the transiTime database so it can used by transitime.
@@ -34,7 +42,8 @@ This will bring the gtfs data from the gtfs file into the transiTime database so
 ### Step 1)-Creating the transiTimeConfig.XML file
 For this, you will need to create a transiTimeConfig.XML file(there may be another way to do this without creating the XML file but I'm not sure how to do it).
 
-look here for an example config file
+look here for an example of the config file you will need to create:
+
 https://github.com/scrudden/transitime-docker/blob/master/config/transiTimeConfig.xml
 
 Create this file somewhere you can reference it. I created it in the transiTime/core by duplicating the pom file and renaming it to transiTimeConfig.xml and then replacing everything in that file with the contents of the transitimeConfig.XML file I linked to above.
@@ -44,6 +53,7 @@ Create this file somewhere you can reference it. I created it in the transiTime/
 You will need to make a few changes to this file for it to work with your setup
 
 The first change will be to alter the database values.
+
 
 transiTimeConfig.xml-orginal file (found on line 36)
 >
@@ -106,4 +116,13 @@ My altered Hibernate file:
    
 >\</hibernate>
 
--c C:\Users\Brendan\Documents\Transitime\core\transiTimeconfig.xml -gtfsDirectoryName C:\Users\Brendan\Documents\GTFS\GTFSAUS\ -storeNewRevs  -maxTravelTimeSegmentLength 1000
+with all that done you can run the line from where you ran SchemaGenorator.jar ie ("where you have transiTime stored"\core\transitime\target
+
+java -jar GtfsFileProcessor.jar -c <transitimeConfig.xmlfilelocation> -gtfsDirectoryName <GTFSfilelocation> -storeNewRevs  -maxTravelTimeSegmentLength 1000
+
+Example
+
+java -jar GtfsFileProcessor.jar -c C:\Users\Brendan\Documents\Transitime\core\transiTimeconfig.xml -gtfsDirectoryName C:\Users\Brendan\Documents\GTFS\GTFSAUS\ -storeNewRevs  -maxTravelTimeSegmentLength 1000
+
+GtfsfileProcessor.jar can run with many different arguments (eg can use a URL for the GTFS instead of file on local machine)
+for a full list type GtfsfileProcessor.jar -help
