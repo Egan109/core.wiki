@@ -10,15 +10,25 @@ To create a QuickStart version of the transiTime application
 Currently the set up of transtime is very complex with little available documentation this creates the first barrier to entry, preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
  
 ##  **Schdule**
-### 7th to 10th June
-
-Begin constructing the stub of the transiTime quickstart.
-The aim is to automate the setup steps I performed manually this week. That is to import a GTFS file into transiTime.
-
-I also intend fixing the bug I found and submitting this fix as a pull request to gain experience with GIT
-
+### 13th to 17th June
+Complete junit test for GtfsFileProcessor.
+Create junit test for SchemaGenerator.
+Continue constructing the stub of the transiTimeQuickStart. This will involve Integrating the SchemaGenerator and GtfsfileProcessor with the transitimeQuickStart GUI.
 ## **Report**
 
+### 7th to 10th June
+
+Started work on GUI for transitimeQuickStart. This is in GitHub. https://github.com/Egan109/core/tree/master/transitimeQuickStart
+Created welcome, input and output panels.
+
+![](http://imgur.com/qUZ0wv4.png)
+![](http://imgur.com/xiUkZzT.png)
+![](http://imgur.com/yl1faeM.png)
+
+Added Information page and file browsing elements to gui.
+Configured transitimeQuickStart module to successfully build with maven and run on foreign (mentors) machine. This was done by altering the pom file. 
+Created junit test stub for GtfsFileProcessor.
+I had a call with my mentor. This is arranged to happen weekly.
 ### 30th-3rd June
 
 I made progress in setting up transiTime.
