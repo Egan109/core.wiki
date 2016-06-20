@@ -10,11 +10,21 @@ To create a QuickStart version of the transiTime application
 Currently the set up of transtime is very complex with little available documentation this creates the first barrier to entry, preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
  
 ##  **Schdule**
-### 13th to 17th June
-Complete junit test for GtfsFileProcessor.
-Create junit test for SchemaGenerator.
-Continue constructing the stub of the transiTimeQuickStart. This will involve Integrating the SchemaGenerator and GtfsfileProcessor with the transitimeQuickStart GUI.
+
+### 20th to 24th June
+Add calling the GtfsFileProcessor function to the gui.
+Fix some errors cause by the postgresql to Hsql migration.
+Continue in setting up and documenting transitime. 
+This will involve running the main module of transitime with a view to automating this in a unit test and then integrating with GUI.
+
 ## **Report**
+
+### 13th to 17th June
+
+Completed junit test for GtfsFileProcessor,
+Added license information to created java files
+Completed a tutorial on  Hibernate/HSQL/Maven allowing greater understanding of the transitime project.
+Configured the Junit Test for GtfsFileProcessor to work with HSQL instead of postgresql. 
 
 ### 7th to 10th June
 
