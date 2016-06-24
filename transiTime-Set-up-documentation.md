@@ -129,3 +129,10 @@ java -jar GtfsFileProcessor.jar -c C:\Users\Brendan\Documents\Transitime\core\tr
 
 GtfsfileProcessor.jar can run with many different arguments (eg can use a URL for the GTFS instead of file on local machine)
 for a full list type GtfsfileProcessor.jar -help
+
+## Running Core.java
+
+to run the Core of the transitime Aplication 
+run the line 
+java 
+-Dtransitime.configFiles=C:\whereyouinstalledtransitime\core\transitime\src\main\resources\transiTimeconfig.xml -Dtransitime.core.agencyId=02 -Dtransitime.logging.dir=C\whereyouinstalledtransitime\core\transitime\logs - jar configRev 0 /dev/null 2>&1
