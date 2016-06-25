@@ -8,14 +8,16 @@ To create a QuickStart version of the transiTime application
 ##Details
 
 Currently the set up of transtime is very complex with little available documentation this creates the first barrier to entry, preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
+
+## Mentors
+My mentors for this project are Séan  Óg Crudden along with Stefan Steiniger
  
 ##  **Schdule**
-
-
-Add calling the GtfsFileProcessor function to the gui.
-Fix some errors cause by the PostgreSQL to Hsql migration.
-Continue in setting up and documenting transitime. 
-This will involve running the main module of transitime with a view to automating this in a unit test and then integrating with GUI.
+### 27th to 1st July
+Create a unit test for the Core of the transitime application
+Fully Implement Calling of the GtfsFileProcessor from the transitimeQuickStart.
+Add Calling Core function to the transiTimeQuickStart.
+Add an output screen to transitimeQuickStart for when processes are running.
 
 ## **Report**
 
@@ -25,7 +27,6 @@ Configured and ran The Core of the transiTime application,
 Fixed errors relating to the postgres to hsql migration. All tests now run successfully.
 Add calling the GtfsFileProcessor function to the QuickStart gui, however not fully functioning.
 Further implemented the browse function in the transitimeQucikStart. you can now select zip files using a file browser.
-I had a call with my mentor. This is arranged to happen weekly.
 
 ### 13th to 17th June
 
@@ -105,5 +106,3 @@ Ref-https://www.youtube.com/watch?v=HVsySz-h9r4
 
 ##Student's Biography
 2nd year Computer science and Software Engineering student at Maynooth University  
-
-.
