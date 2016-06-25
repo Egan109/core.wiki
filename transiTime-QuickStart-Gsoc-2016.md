@@ -11,24 +11,32 @@ Currently the set up of transtime is very complex with little available document
  
 ##  **Schdule**
 
-### 20th to 24th June
+
 Add calling the GtfsFileProcessor function to the gui.
-Fix some errors cause by the postgresql to Hsql migration.
+Fix some errors cause by the PostgreSQL to Hsql migration.
 Continue in setting up and documenting transitime. 
 This will involve running the main module of transitime with a view to automating this in a unit test and then integrating with GUI.
 
 ## **Report**
+
+### 20th to 24th June
+
+Configured and ran The Core of the transiTime application,
+Fixed errors relating to the postgres to hsql migration. All tests now run successfully.
+Add calling the GtfsFileProcessor function to the QuickStart gui, however not fully functioning.
+Further implemented the browse function in the transitimeQucikStart. you can now select zip files using a file browser.
+I had a call with my mentor. This is arranged to happen weekly.
 
 ### 13th to 17th June
 
 Completed junit test for GtfsFileProcessor,
 Added license information to created java files
 Completed a tutorial on  Hibernate/HSQL/Maven allowing greater understanding of the transitime project.
-Configured the Junit Test for GtfsFileProcessor to work with HSQL instead of postgresql. 
+Configured the Junit Test for GtfsFileProcessor to work with HSQL instead of PostgreSQL. 
 
 ### 7th to 10th June
 
-Started work on GUI for transitimeQuickStart. This is in GitHub. https://github.com/Egan109/core/tree/master/transitimeQuickStart
+Started work on GUI for transitimeQuickStart. This is on GitHub. https://github.com/Egan109/core/tree/master/transitimeQuickStart
 Created welcome, input and output panels.
 
 ![](http://imgur.com/qUZ0wv4.png)
@@ -60,7 +68,7 @@ I had a call with my mentor. This is arranged to happen weekly.
 
 ![GUI, OBA, Transitime, Installation, QuickStart, OSgeo, Gsoc, report](http://i.imgur.com/vruNIiB.png)
 -Created draft design for gui detailing input fields and expected output.  
-                            This is a general concept of the Installation gui for the transiTime QuickStart. I designed it                             to mimic the OBA Quickstart to a degree as users using this will most likely be familiar with the OBA version.This i hope will add to the ease of use. 
+                            This is a general concept of the Installation gui for the transiTime QuickStart. I designed it                             to mimic the OBA Quickstart to a degree as users using this will most likely be familiar with the OBA version.This I hope will add to the ease of use. 
 
 -Researched further into GTFS and GTFS realtime feeds gaining a greater understanding of the project with help from my                          mentor.
 
