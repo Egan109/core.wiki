@@ -135,4 +135,4 @@ for a full list type GtfsfileProcessor.jar -help
 To run the Core of the transitime Application 
 run the line 
 java 
--Dtransitime.configFiles=C:\whereyouinstalledtransitime\core\transitime\src\main\resources\transiTimeconfig.xml -Dtransitime.core.agencyId=02 -Dtransitime.logging.dir=C\whereyouinstalledtransitime\core\transitime\logs - jar configRev 0 /dev/null 2>&1
+-Dtransitime.configFiles=C:\<whereyouinstalledtransitime>\core\transitime\src\main\resources\transiTimeconfig.xml -Dtransitime.core.agencyId=02 -Dtransitime.logging.dir=C\<whereyouinstalledtransitime?\core\transitime\logs - jar configRev 0 /dev/null 2>&1
