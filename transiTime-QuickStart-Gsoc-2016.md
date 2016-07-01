@@ -13,13 +13,21 @@ Currently the set up of transtime is very complex with little available document
 My mentors for this project are Séan  Óg Crudden along with Stefan Steiniger
  
 ##  **Schdule**
-### 27th to 1st July
-Create a unit test for the Core of the transitime application
-Fully Implement Calling of the GtfsFileProcessor from the transitimeQuickStart.
-Add Calling Core function to the transiTimeQuickStart.
-Add an output screen to transitimeQuickStart for when processes are running.
+3rd to 8th July
+Create a unit test to call Apikeymanager.
+Add calling Apikeymanager to QuickStart.
+Run Apikeymanager in jetty
+Add Apikeymanager calling in jetty to quickStart
 
 ## **Report**
+
+### 27th to 1st July
+
+Created a unit test for the transitime Core.
+Added Core calling function to transiTimeQuickStart.
+Added realtimefeedURL input to transiTimeQuickStart.
+Added log location input to transiTimeQuickStart.
+Added placeholder outputs to output panel.
 
 ### 20th to 24th June
 
