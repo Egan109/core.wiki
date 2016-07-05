@@ -136,3 +136,7 @@ To run the Core of the transitime Application
 run the line 
 java 
 -Dtransitime.configFiles=C:\<whereyouinstalledtransitime>\core\transitime\src\main\resources\transiTimeconfig.xml -Dtransitime.core.agencyId=02 -Dtransitime.logging.dir=C\<whereyouinstalledtransitime>\core\transitime\logs - jar configRev 0 /dev/null 2>&1
+
+transiTimeconfig.xml, agencyId, and logs location are virtual machine arguments while configRev is a program arugment,
+The log location is where the output of core will go, ie the log files, it will create a series of folders for each day and month in the specified location
+
