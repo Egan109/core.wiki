@@ -13,13 +13,21 @@ Currently the set up of transtime is very complex with little available document
 My mentors for this project are Séan  Óg Crudden along with Stefan Steiniger
  
 ##  **Schdule**
-3rd to 8th July
-Create a unit test to call Apikeymanager.
-Add calling Apikeymanager to QuickStart.
-Run Apikeymanager in jetty
-Add Apikeymanager calling in jetty to quickStart
+
+11th to 15th July
+Finish starting API webapp in Jetty from unit test.
+Add starting Api in Jetty to QuickStart.
+Add create web agency to QuickStart.
 
 ## **Report**
+
+### 3rd to 8th July
+
+Ran the Apikeymanager successfully.
+Added calling Apikeymanager to QuickStart.
+Added Apikeymanager output to QuickStart .
+Completed a Jetty tutorial.
+Started work on starting API webapp in Jetty from a unit test.
 
 ### 27th to 1st July
 
