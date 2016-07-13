@@ -130,6 +130,14 @@ java -jar GtfsFileProcessor.jar -c C:\Users\Brendan\Documents\Transitime\core\tr
 GtfsfileProcessor.jar can run with many different arguments (eg can use a URL for the GTFS instead of file on local machine)
 for a full list type GtfsfileProcessor.jar -help
 
+## Running CreateApikey
+This is will create an api key for the system to use
+This will have to run from the target directory of transitime like GtfsFileprocessor
+java -jar CreateAPIKey.jar -c "Whereyouhavetransitimestored/core/transitime/src/main/resources/transiTimeconfig.xml" -d "foo" -e "email@adress" -n "Name" -p "123456" -u "http://www.transitime.org"
+
+eample
+-c "C:/Users/Brendan/Documents/Transitime/core/transitime/src/main/resources/transiTimeconfig.xml" -d "foo" -e "egan109@gmail.com" -n "Brendan Egan" -p "123456" -u "http://www.transitime.org"
+
 ## Running Core.java
 
 To run the Core of the transitime Application 
