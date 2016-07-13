@@ -133,6 +133,7 @@ for a full list type GtfsfileProcessor.jar -help
 ## Running CreateApikey
 This is will create an api key for the system to use
 This will have to run from the target directory of transitime like GtfsFileprocessor
+
 java -jar CreateAPIKey.jar -c "Whereyouhavetransitimestored/core/transitime/src/main/resources/transiTimeconfig.xml" -d "foo" -e "email@adress" -n "Name" -p "123456" -u "http://www.transitime.org"
 
 eample
