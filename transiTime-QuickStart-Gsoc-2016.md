@@ -14,7 +14,8 @@ My mentors for this project are Séan  Óg Crudden along with Stefan Steiniger
  
 ##  **Schdule**
 
-18th to 22nd July
+### 18th to 22nd July
+
 Debug Api in jetty function in QuickStart
 Add create web agency to QuickStart.
 
