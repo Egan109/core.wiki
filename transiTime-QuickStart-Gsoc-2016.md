@@ -14,13 +14,16 @@ My mentors for this project are Séan  Óg Crudden along with Stefan Steiniger
  
 ##  **Schdule**
 
-### 11th to 15th July
-
-Finish starting API webapp in Jetty from unit test.
-Add starting Api in Jetty to QuickStart.
+18th to 22nd July
+Debug Api in jetty function in QuickStart
 Add create web agency to QuickStart.
 
 ## **Report**
+
+### 11th to 15th July
+
+Added Api in Jetty unit test
+Added Api in jetty function to QuickStart
 
 ### 3rd to 8th July
 
