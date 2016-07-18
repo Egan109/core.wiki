@@ -31,36 +31,53 @@ Added Api in jetty function to QuickStart
 ### 3rd to 8th July
 
 Ran the Apikeymanager successfully.
+
 Added calling Apikeymanager to QuickStart.
+
 Added Apikeymanager output to QuickStart .
+
 Completed a Jetty tutorial.
+
 Started work on starting API webapp in Jetty from a unit test.
 
 ### 27th to 1st July
 
 Created a unit test for the transitime Core.
+
 Added Core calling function to transiTimeQuickStart.
+
 Added realtimefeedURL input to transiTimeQuickStart.
+
 Added log location input to transiTimeQuickStart.
+
 Added placeholder outputs to output panel.
 
 ### 20th to 24th June
 
 Configured and ran The Core of the transiTime application,
+
 Fixed errors relating to the postgres to hsql migration. All tests now run successfully.
+
 Add calling the GtfsFileProcessor function to the QuickStart gui, however not fully functioning.
+
 Further implemented the browse function in the transitimeQucikStart. you can now select zip files using a file browser.
 
 ### 13th to 17th June
 
 Completed junit test for GtfsFileProcessor,
+
 Added license information to created java files
+
 Completed a tutorial on  Hibernate/HSQL/Maven allowing greater understanding of the transitime project.
+
 Configured the Junit Test for GtfsFileProcessor to work with HSQL instead of PostgreSQL. 
 
 ### 7th to 10th June
 
-Started work on GUI for transitimeQuickStart. This is on GitHub. https://github.com/Egan109/core/tree/master/transitimeQuickStart
+Started work on GUI for transitimeQuickStart. This is on GitHub. 
+
+https://github.com/Egan109/core/tree/master/transitimeQuickStart
+
 Created welcome, input and output panels.
 
 ![](http://imgur.com/qUZ0wv4.png)
