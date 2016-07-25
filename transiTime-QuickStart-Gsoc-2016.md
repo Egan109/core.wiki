@@ -14,13 +14,21 @@ My mentors for this project are Séan  Óg Crudden along with Stefan Steiniger
  
 ##  **Schdule**
 
-### 18th to 22nd July
+### 25th to 29th
 
-Debug Api in jetty function in QuickStart
-
-Add create web agency to QuickStart.
+Debug transitime tests.
+Change the config file used from transiTimeconfig.xml to transitime.properties file.
+Have webapp functioning.
 
 ## **Report**
+### 18th to 22nd July
+
+Jetty Api has been debugged. The TransitimeQuickStart can now run from maven using the command:
+mvn exec:java -Dexec.mainClass="org.transitime.gui.TransitimeQuickStart".
+With help from my mentor, the issue which stopped transitimeAPI.war running from the quickstart jar now has a solution. This solution needs to be integrated.
+All tests in the transitimeQuickStart run and pass.
+Gui has been tidied up. Real output locations/urls added.
+Code has been tidied up, try catch blocks added to all methods. along with logger output.
 
 ### 11th to 15th July
 
