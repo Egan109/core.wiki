@@ -14,20 +14,47 @@ My mentors for this project are Séan  Óg Crudden along with Stefan Steiniger
  
 ##  **Schdule**
 
-### 25th to 29th
-
-Debug transitime tests.
+### 8th to 12th
 Change the config file used from transiTimeconfig.xml to transitime.properties file.
-Have webapp functioning.
+
+Implement the solution to allow transitimeQuickStart to run as a .jar
+
+Document in java docs the transitimeQuickStart Code.
 
 ## **Report**
+### 1st to 5th of august
+
+Added multiple functions to webapps. It now uses the right apikey for api calls.
+
+Map in the Webapp now works.
+
+We now have a working gtfs RealtimeFeed. Thanks to Sheldon, and sound transit for supplying this. This will be the new default data used in the TransitimeQuickStart.
+
+Added an exception panel that will show when an exception occurs in starting transitimeQuickStart.
+
+Added opening webapp in default browser from output panel.
+
+### 25th to 29th
+Transitime Tests using database now pass.
+
+Added webapp unit test.
+
+Added webapp calling to transitimeQuickStart.
+
+The Webapp and api now run on the same server.
 ### 18th to 22nd July
 
-Jetty Api has been debugged. The TransitimeQuickStart can now run from maven using the command:
+Jetty Api has been debugged.
+
+The TransitimeQuickStart can now run from maven using the command:
 mvn exec:java -Dexec.mainClass="org.transitime.gui.TransitimeQuickStart".
+
 With help from my mentor, the issue which stopped transitimeAPI.war running from the quickstart jar now has a solution. This solution needs to be integrated.
+
 All tests in the transitimeQuickStart run and pass.
+
 Gui has been tidied up. Real output locations/urls added.
+
 Code has been tidied up, try catch blocks added to all methods. along with logger output.
 
 ### 11th to 15th July
