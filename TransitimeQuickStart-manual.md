@@ -42,7 +42,7 @@ If you wish to use your own gtfs file and realtime feed please enter it correctl
 If you wish to simple see transitime running leave these fields empty.
 Choose to start web app if you wish to see transitime realtime map data and predictions(recommended)
 
-Click next it will take serval minutes to complete.
+Click next, the gui will freeze and become unresponsive, this is expected and will stay like this for serval minutes (currently working on a progress bar to solve this)
 
 When completed you should see an output screen with values you can enter into the onebusaway quickStart.
 Otherwise, you can open the web app your default browser (the bottom open in browser button)
