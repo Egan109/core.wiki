@@ -18,10 +18,15 @@ With that done navigate to this directory via command prompt and download the co
 It should start downloading the code.
 When that's complete move to the core directory
 From here you should see all the transitime modules like this
+
 transitime
+
 transitimeApi	
+
 transitimeQuickStart
+
 transitimeWebapp
+
 Along with some other misc files. If not something has gone wrong and you should go back and retry to download the repository.
 From here you need to build the program, you can do this by running the line
 > mvn install -DskipTests
