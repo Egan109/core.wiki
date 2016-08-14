@@ -10,15 +10,18 @@ To create a QuickStart version of the transiTime application
 Currently, the set up of transtime is very complex with little available documentation this creates the first barrier to entry, preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
 
 ## Mentors
-My mentors for this project are Séan  Óg Crudden along with Stefan Steiniger
+My mentors for this project are Séan  Óg Crudden,Stefan Steiniger along with Sean Barbeau.
 
 ## Transitime Working!
-TransitimeQuickStart has gotten to a functional level and only requires a few more updates to be fully complete (progress bar, some more testing)
+TransitimeQuickStart has gotten to a functional level with only a few issues remaining, which can be seen here:
+
+https://github.com/Egan109/core/issues
+
 Here are some pictures of it running.
 
 The first GUI element, the Input Panel
 
-![](http://i.imgur.com/P3fujFo.png)
+![](http://i.imgur.com/SDB4IOv.png)
 
 This leads to the second panel the Output Panel
 
