@@ -30,6 +30,10 @@ Here you can see an example running with the default gtfs files for transitimeQu
 
 ![](http://i.imgur.com/gZj2BcK.png)
 
+Here is another exmample with same data. differant route. note the bus information
+
+![](http://i.imgur.com/kCFTass.png?1)
+
 
  
 ##  **Schedule**
