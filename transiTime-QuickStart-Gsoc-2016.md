@@ -7,16 +7,16 @@ To create a QuickStart version of the transiTime application
 
 ##Details
 
-Currently the set up of transtime is very complex with little available documentation this creates the first barrier to entry, preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
+Currently, the set up of transtime is very complex with little available documentation this creates the first barrier to entry, preventing adoption and lowering ease of use, my goal is to create a QuickStart version of the TransitTime application similar to the current OneBusAway's Quickstart 
 
 ## Mentors
 My mentors for this project are Séan  Óg Crudden along with Stefan Steiniger
 
 ## Transitime Working!
 TransitimeQuickStart has gotten to a functional level and only requires a few more updates to be fully complete (progress bar, some more testing)
-Here is some pictures of it running.
+Here are some pictures of it running.
 
-The first gui element, the Input Panel
+The first GUI element, the Input Panel
 
 ![](http://i.imgur.com/P3fujFo.png)
 
@@ -24,13 +24,13 @@ This leads to the second panel the Output Panel
 
 ![](http://i.imgur.com/Ilc7vLC.png)
 
-From here you can select open in browser to see the webapp running in your default browser.
+From here you can select open in browser to see the web app running in your default browser.
 
 Here you can see an example running with the default gtfs files for transitimeQuickStart.
 
 ![](http://i.imgur.com/gZj2BcK.png)
 
-Here is another exmample with same data. differant route. note the bus information
+Here is another example with same data. different route. note the bus information
 
 ![](http://i.imgur.com/kCFTass.png?1)
 
@@ -48,27 +48,27 @@ Document in java docs the transitimeQuickStart Code.
 ## **Report**
 ### 1st to 5th of august
 
-Added multiple functions to webapps. It now uses the right apikey for api calls.
+Added multiple functions to web apps. It now uses the right API key for API calls.
 
-Map in the Webapp now works.
+The map in the Web app now works.
 
 We now have a working gtfs RealtimeFeed. Thanks to Sheldon, and sound transit for supplying this. This will be the new default data used in the TransitimeQuickStart.
 
 Added an exception panel that will show when an exception occurs in starting transitimeQuickStart.
 
-Added opening webapp in default browser from output panel.
+Added opening web app in default browser from output panel.
 
 ### 25th to 29th
 Transitime Tests using database now pass.
 
-Added webapp unit test.
+Added web app unit test.
 
-Added webapp calling to transitimeQuickStart.
+Added web app calling to transitimeQuickStart.
 
-The Webapp and api now run on the same server.
+The Web app and API now run on the same server.
 ### 18th to 22nd July
 
-Jetty Api has been debugged.
+Jetty API has been debugged.
 
 The TransitimeQuickStart can now run from maven using the command:
 mvn exec:java -Dexec.mainClass="org.transitime.gui.TransitimeQuickStart".
@@ -77,15 +77,15 @@ With help from my mentor, the issue which stopped transitimeAPI.war running from
 
 All tests in the transitimeQuickStart run and pass.
 
-Gui has been tidied up. Real output locations/urls added.
+Gui has been tidied up. Real output locations/URLs added.
 
-Code has been tidied up, try catch blocks added to all methods. along with logger output.
+The code has been tidied up, try catch blocks added to all methods. along with logger output.
 
 ### 11th to 15th July
 
-Added Api in Jetty unit test
+Added API in Jetty unit test
 
-Added Api in jetty function to QuickStart
+Added API in jetty function to QuickStart
 
 ### 3rd to 8th July
 
@@ -97,7 +97,7 @@ Added Apikeymanager output to QuickStart .
 
 Completed a Jetty tutorial.
 
-Started work on starting API webapp in Jetty from a unit test.
+Started work on starting API web app in Jetty from a unit test.
 
 ### 27th to 1st July
 
@@ -115,7 +115,7 @@ Added placeholder outputs to output panel.
 
 Configured and ran The Core of the transiTime application,
 
-Fixed errors relating to the postgres to hsql migration. All tests now run successfully.
+Fixed errors relating to the Postgres to hsql migration. All tests now run successfully.
 
 Add calling the GtfsFileProcessor function to the QuickStart gui, however not fully functioning.
 
@@ -143,7 +143,7 @@ Created welcome, input and output panels.
 ![](http://imgur.com/xiUkZzT.png)
 ![](http://imgur.com/yl1faeM.png)
 
-Added Information page and file browsing elements to gui.
+Added Information page and file browsing elements to GUI.
 Configured transitimeQuickStart module to successfully build with maven and run on foreign (mentors) machine. This was done by altering the pom file. 
 Created junit test stub for GtfsFileProcessor.
 I had a call with my mentor. This is arranged to happen weekly.
@@ -190,7 +190,7 @@ I had a call with my mentor. This is arranged to happen weekly.
 
 2. Set up and link Github Wiki from Osgeo website-done
 
-3. Put sample test project into Github, get use to github-done
+3. Put sample test project into Github, get use to GitHub-done
 Ref-https://www.youtube.com/watch?v=HVsySz-h9r4
 
 4. Clone TransiTime from Github and build with maven then pull into eclipse using eclipse maven plugin-done
