@@ -11,8 +11,28 @@ Currently the set up of transtime is very complex with little available document
 
 ## Mentors
 My mentors for this project are Séan  Óg Crudden along with Stefan Steiniger
+
+## Transitime Working!
+TransitimeQuickStart has gotten to a functional level and only requires a few more updates to be fully complete (progress bar, some more testing)
+Here is some pictures of it running.
+
+The first gui element, the Input Panel
+
+![](http://i.imgur.com/P3fujFo.png)
+
+This leads to the second panel the Output Panel
+
+![](http://i.imgur.com/Ilc7vLC.png)
+
+From here you can select open in browser to see the webapp running in your default browser.
+
+Here you can see an example running with the default gtfs files for transitimeQuickStart.
+
+![](http://i.imgur.com/gZj2BcK.png)
+
+
  
-##  **Schdule**
+##  **Schedule**
 
 ### 8th to 12th
 Change the config file used from transiTimeconfig.xml to transitime.properties file.
