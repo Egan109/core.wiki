@@ -12,6 +12,26 @@ Currently, the set up of transtime is very complex with little available documen
 ## Mentors
 My mentors for this project are Séan  Óg Crudden,Stefan Steiniger along with Sean Barbeau.
 
+##To try out the transitimeQuickStart:
+
+https://github.com/Egan109/core/wiki/TransitimeQuickStart-manual
+
+##Links to project
+
+https://github.com/Egan109/core/commits/master
+
+All code produced for the project:
+
+https://github.com/Egan109/core/tree/master/transitimeQuickStart
+
+Wiki page with slide/images of transitime running:
+
+https://github.com/Egan109/core/wiki/transiTime-QuickStart-Gsoc-2016
+
+Set up documentation produced during construction of code for future developers to work on transiTime.
+
+https://github.com/Egan109/core/wiki/transiTime-Set-up-documentation
+
 ## Transitime Working!
 TransitimeQuickStart has gotten to a functional level with only a few issues remaining, which can be seen here:
 
@@ -39,7 +59,7 @@ Here is another example with same data. different route. note the bus informatio
 
 
  
-##  **Schedule**
+## **Report**
 
 ### 8th to 12th
 Change the config file used from transiTimeconfig.xml to transitime.properties file.
@@ -48,7 +68,7 @@ Implement the solution to allow transitimeQuickStart to run as a .jar
 
 Document in java docs the transitimeQuickStart Code.
 
-## **Report**
+
 ### 1st to 5th of august
 
 Added multiple functions to web apps. It now uses the right API key for API calls.
