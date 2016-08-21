@@ -4,7 +4,7 @@ There are 2 ways to start the transitimeQuickStart, the simplest and easiest is 
 ## Running as Jar (Recommended for ease of use)
 First, download the Jar using the link here:
 
-https://www.dropbox.com/s/4zlvz9sg2b0qgf4/transitimeQuickStart.jar?dl=0
+https://drive.google.com/open?id=0B-abgEUSMHdeaml1NUF5MGhUaW8
 
 When downloaded simple double click it, or you can run it from the command line using java -jar transitimeQuickStart.jar
 
