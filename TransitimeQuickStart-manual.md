@@ -49,7 +49,7 @@ Choose to start web app if you wish to see transiTime realtime map data and pred
 
 Click next, a progress bar will appear below. may take several minutes to start up.
 
-http://i.imgur.com/Ilc7vLC.png
+![](http://i.imgur.com/Ilc7vLC.png)
 
 When completed you should see an output screen with values you can enter into the onebusaway quickStart.
 Otherwise, you can open the web app your default browser (the bottom "open in browser" button)
