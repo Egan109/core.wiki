@@ -38,6 +38,7 @@ This will take a few minutes to run. when complete navigate to transitimeQuickSt
 The gui should then pop up if done correctly.
 
 ## When running
+![](http://i.imgur.com/SDB4IOv.png)
 You should see a GUI pop up with multiple fields where you can enter your data. Please note that transitimeQuickStart will use default values if nothing entered. 
 
 If you wish to use your own gtfs file and realtime feed please enter it correctly into the fields. 
